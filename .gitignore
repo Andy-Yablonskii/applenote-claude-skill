@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Local conversation archives (never commit personal notes)
+applenote-summaries/
+*.local.md
+
+# Editor / tooling
+.vscode/
+.idea/
+*.swp
+
+# Node (in case contributors add tooling later)
+node_modules/
+npm-debug.log*
